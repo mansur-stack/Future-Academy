@@ -1,0 +1,599 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+  color: #333;
+}
+
+/* HEADER STYLES */
+.header {
+  width: 100%;
+  height: 110px;
+  background: #fff;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  padding: 0 40px;
+  justify-content: space-between;
+}
+
+/* LOGO */
+.logo img {
+  height: 60px;
+  object-fit: contain;
+}
+
+/* NAVIGATION */
+.navigation .nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.navigation .nav-links a {
+  text-decoration: none;
+  color: #333;
+  font-size: 16px;
+  transition: 0.2s;
+}
+
+/* HOVER EFFECT */
+.navigation .nav-links a:hover {
+  color: #0066ff;
+}
+
+.chess-section {
+  display: flex;
+  padding: 80px 120px;
+  background: #0d1b49;
+  color: white;
+}
+
+.chess-section .left {
+  width: 50%;
+  padding-right: 40px;
+}
+
+.chess-section h1 {
+  font-size: 42px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.chess-section .subtitle {
+  font-size: 20px;
+  opacity: 0.8;
+  margin-bottom: 25px;
+}
+
+.chess-section .info p {
+  font-size: 16px;
+  margin-bottom: 6px;
+  opacity: 0.9;
+}
+
+.chess-section .price {
+  margin-top: 25px;
+  font-size: 22px;
+}
+
+.chess-section .free-class {
+  font-size: 18px;
+  font-weight: 600;
+  margin-top: 6px;
+}
+
+.chess-section .desc {
+  opacity: 0.7;
+  font-size: 14px;
+  margin-top: 6px;
+}
+
+.chess-section .btn {
+  margin-top: 25px;
+  padding: 14px 28px;
+  background: #ff9c00;
+  border: none;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #222;
+  font-weight: 600;
+}
+
+.chess-section .right {
+  width: 50%;
+  display: flex;
+  justify-content: center;
+}
+
+.chess-section .right img {
+  width: 95%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* Goals section */
+.goals {
+  background: #f5f7fb;
+  padding: 70px 120px;
+}
+
+.goal {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.goal .panda {
+  width: 140px;
+  margin-right: 20px;
+}
+
+.goal .bubble {
+  background: #fff;
+  padding: 15px 22px;
+  border-radius: 12px;
+  border: 1px solid #ddd;
+  max-width: 350px;
+}
+
+.goal-items {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+
+.goal-items .item {
+  width: 23%;
+  text-align: center;
+}
+
+.goal-items img {
+  width: 45px;
+  margin-bottom: 10px;
+}
+
+.goal-items h3 {
+  font-size: 18px;
+  margin-bottom: 8px;
+}
+
+.goal-items p {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.video-section {
+  background: #f6f8fc;
+  padding: 80px 120px;
+  text-align: center;
+  position: relative;
+}
+
+.video-wrapper {
+  width: 700px;
+  height: 380px;
+  border-radius: 18px;
+  margin: 0 auto 40px;
+  overflow: hidden;
+  position: relative;
+  background: #ccc;
+}
+
+.video-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.play-btn {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+.title {
+  font-size: 32px;
+  font-weight: 700;
+  margin: 20px 0 18px;
+  color: #111;
+}
+
+.description {
+  max-width: 900px;
+  margin: 0 auto;
+  font-size: 16px;
+  opacity: 0.85;
+  line-height: 1.6;
+  color: #222;
+}
+
+.features {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 40px;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.features .item {
+  width: calc(100% / 6 - 15px);
+  text-align: center;
+}
+
+.features .item img {
+  width: 45px;
+  margin-bottom: 10px;
+}
+
+.features .item p {
+  font-size: 14px;
+  opacity: 0.85;
+}
+
+/* bottom blue section */
+.dark-info {
+  background: #0b1d48;
+  color: white;
+  padding: 80px 120px;
+  text-align: center;
+}
+
+.dark-info .text-box {
+  max-width: 850px;
+  margin: 0 auto 40px;
+  font-size: 16px;
+  opacity: 0.9;
+  line-height: 1.6;
+}
+
+.dark-btn {
+  padding: 14px 28px;
+  background: #ea960f;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  font-weight: 600;
+}
+.dark-btn:hover {
+  background: #dd8d169c;
+}
+
+.school-section {
+  padding: 60px 120px;
+  background: #f6f8fc;
+}
+
+.section-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-bottom: 12px;
+  color: #0d1b49;
+}
+
+.section-subtitle {
+  max-width: 900px;
+  font-size: 16px;
+  opacity: 0.85;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+.school-gallery {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-bottom: 40px;
+}
+
+.school-gallery img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.line {
+  width: 160px;
+  height: 3px;
+  background: linear-gradient(90deg, #f08d22, #0099cc);
+  border-radius: 6px;
+}
+
+/* Course Content Section */
+.course-content {
+  padding: 60px 120px;
+  position: relative;
+  background: #fff;
+}
+
+.content-title {
+  font-size: 30px;
+  font-weight: 700;
+  margin-bottom: 18px;
+  color: #0d1b49;
+}
+
+.content-text {
+  max-width: 900px;
+  font-size: 16px;
+  opacity: 0.85;
+  line-height: 1.6;
+  margin-bottom: 35px;
+}
+
+.course-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.course-info p {
+  font-size: 15px;
+  margin-bottom: 4px;
+}
+
+.free-box {
+  padding: 12px 18px;
+  border: 2px solid #0d1b49;
+  border-radius: 10px;
+  font-weight: 600;
+  background: #fff;
+}
+
+.course-price {
+  font-size: 20px;
+  margin-bottom: 25px;
+}
+
+.course-btn {
+  padding: 14px 26px;
+  background: #ff9c00;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #222;
+}
+
+.course-panda {
+  width: 160px;
+  position: absolute;
+  right: 100px;
+  bottom: 20px;
+}
+.chess-section .btn:hover {
+  background: #e68a00;
+}
+.chess-section .dark-btn {
+  background: #ff9c00;
+}
+.chess-section .dark-btn:hover {
+  background: #e68a00;
+}
+.chess-section .price {
+  color: #ff9c00;
+}
+
+.teachers-section {
+  background: #001844; /* Dark navy */
+  padding: 80px 120px;
+  color: #fff;
+  position: relative;
+}
+
+.teachers-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 50px;
+}
+
+.teachers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 26px;
+  justify-content: center;
+}
+
+.teacher-card {
+  background: #fff;
+  color: #111;
+  padding: 28px 20px;
+  border-radius: 14px;
+  text-align: center;
+  box-shadow: 0 4px 18px rgba(0, 0, 0, 0.1);
+}
+
+.teacher-photo {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 18px;
+  border: 3px solid #4ea9ff;
+}
+
+.teacher-name {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
+
+.teacher-info {
+  font-size: 14px;
+  line-height: 1.4;
+  opacity: 0.85;
+}
+.teacher-card:hover {
+  transform: translateY(-8px);
+  transition: 0.3s;
+}
+.teacher-card:hover .teacher-photo {
+  border-color: #ff9c00;
+  transition: 0.3s;
+}
+
+.footer {
+  background: #081733;
+  color: #fff;
+  padding: 50px 80px;
+  font-family: Arial, sans-serif;
+}
+
+.footer-top {
+  background: #f6f9ff;
+  color: #000;
+  padding: 30px;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 50px;
+}
+
+.footer-top h3 {
+  margin-top: 0;
+  margin-bottom: 10px;
+  font-size: 22px;
+}
+
+.footer-form {
+  display: flex;
+  gap: 10px;
+}
+
+.footer-form input {
+  padding: 12px 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.footer-form button {
+  padding: 12px 20px;
+  border: none;
+  background: #ff9b30;
+  color: #fff;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+.footer-logo h2 {
+  margin-top: 0;
+}
+
+.footer-links {
+  display: flex;
+  gap: 60px;
+}
+
+.footer-links h4 {
+  margin-top: 0;
+  margin-bottom: 8px;
+  font-size: 15px;
+  color: #ffda83;
+}
+
+.footer-links a {
+  display: block;
+  color: #ccc;
+  margin-bottom: 6px;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-links a:hover {
+  color: #fff;
+}
+
+.footer-copy {
+  text-align: center;
+  margin-top: 50px;
+  font-size: 13px;
+  opacity: 0.6;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .footer-bottom {
+    flex-direction: column;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 30px;
+  }
+
+  .footer-form {
+    flex-direction: column;
+  }
+
+  .footer-top {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .chess-section {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .chess-section .left,
+  .chess-section .right {
+    width: 100%;
+    padding: 0;
+  }
+
+  .chess-section .right {
+    margin-top: 30px;
+  }
+
+  .goal-items {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .goal-items .item {
+    width: 100%;
+  }
+
+  .video-wrapper {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .features .item {
+    width: calc(50% - 15px);
+  }
+
+  .teachers-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
